@@ -1,0 +1,27 @@
+@import "tailwindcss";
+.btn {
+    padding: 12px 24px;
+    color: #ffff;
+    font-weight: bold;
+    border-radius: 0.75rem;
+    transition: 0.2s linear;
+}
+
+.card {
+    width: 11.25rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.counter {
+    padding: 0.75rem;
+    font-weight: bold;
+    font-size: 3.75rem;
+    line-height: 1;
+    color: #fb923c;
+}
+
+.tag{
+     font-size: 1.125rem;
+    color: #bef264;
+}

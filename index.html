@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hw 33</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="bg-blue-900 flex-col gap-10 flex items-center justify-center min-h-screen">
+    <div class="box w-179 bg-gray-800 rounded-2xl p-9 shadow-2xl text-center justify-center">
+        <!-- Clock Part Start -->
+        <div>
+            <h1 id="clock" class="text-7xl font-bold text-cyan-400 hover:text-cyan-700">00:00:00 AM</h1>
+        </div>
+        <!-- Clock Part End -->
+
+        <!-- Stopwatch Part Start -->
+        <div>
+            <h2 id="watch" class="p-5 text-6xl font-bold text-yellow-400">0</h2>
+            <div class="gap-4 flex items-center justify-center">
+                <button class="btn bg-green-500 hover:bg-green-700" onclick="s1Watch()">
+                    Start
+                </button>
+                <button class="btn bg-red-500 hover:bg-red-700" onclick="s2Watch()">
+                    Stop
+                </button>
+                <button class="btn bg-gray-500 hover:bg-gray-700" onclick="rWatch()">
+                    Reset
+                </button>
+            </div>
+        </div>
+        <!-- Stopwatch Part End -->
+
+        <!-- Counter Part Start -->
+        <div class="p-8 flex-wrap items-center justify-center flex gap-5">
+            <div class="card">
+                <h2 class="counter" data-number="111">111</h2>
+                <p class="tag">Projects</p>
+            </div>
+            <div class="card">
+                <h2 class="counter" data-number="222">222</h2>
+                <p class="tag">Clients</p>
+            </div>
+            <div class="card">
+                <h2 class="counter" data-number="333">333</h2>
+                <p class="tag">Reviews</p>
+            </div>
+        </div>
+    </div>
+    <!-- Counter Part End -->
+    <script src="script.js"></script>
+</body>
+
+</html>
